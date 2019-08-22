@@ -6,7 +6,9 @@
 > Objectives
 After completing this lab, you should be able to:
 Activate an Azure subscription.
-Configure and enable directory syncing.
-Note: The lab steps for this course change frequently due to updates to Intune and other cloud services referenced in the course. Microsoft Learning updated the lab steps frequently, so they are not available in this manual. Your instructor will provide you with the lab documentation.
-Lab setup
-Estimated time: 30 minutes
+**Configure and enable directory syncing.**
+Note: The lab steps for this course change frequently due to updates to Intune and other cloud services referenced in the course. Microsoft Learning updated the lab steps frequently, so they are not available in this manual. Your instructor ### ### will provide you with the lab documentation.
+1. Lab Setup
+
+`Estimated time: 30 minutes`
+
